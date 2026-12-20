@@ -41,7 +41,3 @@ Designed the circuit and PCB in KiCad, with 10 LEDs arranged around a star. Basi
 ## 3D View
 <img width="712" height="660" alt="image" src="https://github.com/user-attachments/assets/2993169e-aaa6-446f-9d8e-10146f5570f7" />
 <img width="797" height="695" alt="image" src="https://github.com/user-attachments/assets/c6da96e3-fdac-48eb-8203-0154c852db35" />
-
----
-
-made with KiCad and a little too much enthusiasm for LEDs. ⭐
