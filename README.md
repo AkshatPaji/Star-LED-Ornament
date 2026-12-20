@@ -10,10 +10,6 @@ Designed the circuit and PCB in KiCad, with 10 LEDs arranged around a star. Basi
 
 # Bill of Materials (BOM)
 
-Manufacturing quote from JLCPCB for **5 assembled PCBs**.
-
-# Bill of Materials (BOM)
-
 | Reference | Component | Value / Part | Quantity per PCB | LCSC Part | Cost per PCB |
 |---|---|---|---:|---|---:|
 | U1 | Decade Counter | CD4017BED | 1 | C51898328 | $0.1196 |
