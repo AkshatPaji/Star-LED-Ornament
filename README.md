@@ -31,11 +31,13 @@ Designed the circuit and PCB in KiCad, with 10 LEDs arranged around a star. Basi
 # Project Pictures
 
 ## PCB Design
-<img width="775" height="731" alt="image" src="https://github.com/user-attachments/assets/5f637b68-9109-407c-bb44-d195d130f087" />
+<img width="992" height="821" alt="image" src="https://github.com/user-attachments/assets/16efa111-16ea-4867-b7a9-25e7b3b01ad4" />
+
 
 
 ## Schematic
-<img width="1316" height="792" alt="image" src="https://github.com/user-attachments/assets/9df04266-76e3-4eba-ae22-f22d7f1418f8" />
+<img width="916" height="744" alt="image" src="https://github.com/user-attachments/assets/12dd6311-e95e-4127-9492-dfd241a1b1cc" />
+
 
 
 ## 3D View
